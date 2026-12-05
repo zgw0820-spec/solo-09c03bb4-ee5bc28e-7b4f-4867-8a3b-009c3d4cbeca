@@ -1,0 +1,78 @@
+{
+  "epoch": 13,
+  "osds": [
+    {
+      "osd": 0,
+      "uuid": "52547a8e-9035-4be5-9f06-5b6496264e5d",
+      "up": 1,
+      "down": 0,
+      "in": 1,
+      "out": 0
+    },
+    {
+      "osd": 1,
+      "uuid": "d0cb1dcf-9de4-4734-b6aa-b056e90d0b9a",
+      "up": 1,
+      "down": 0,
+      "in": 1,
+      "out": 0
+    },
+    {
+      "osd": 2,
+      "uuid": "f16d6dcc-a7f1-4def-8391-e25692cae4b5",
+      "up": 1,
+      "down": 0,
+      "in": 1,
+      "out": 0
+    },
+    {
+      "osd": 3,
+      "uuid": "0fa743cf-e8ac-40d3-b2b6-15c31df38d9e",
+      "up": 0,
+      "down": 1,
+      "in": 1,
+      "out": 0
+    },
+    {
+      "osd": 4,
+      "uuid": "5d098bfe-a1c5-4924-b2a4-ecdcf4a5843f",
+      "up": 1,
+      "down": 0,
+      "in": 1,
+      "out": 0
+    },
+    {
+      "osd": 5,
+      "uuid": "c6e1bd1e-e987-46d6-85cb-78d5f24dc852",
+      "up": 1,
+      "down": 0,
+      "in": 1,
+      "out": 0
+    },
+    {
+      "osd": 6,
+      "uuid": "f8a65bed-eef9-455e-982a-7785f3028453",
+      "up": 1,
+      "down": 0,
+      "in": 1,
+      "out": 0
+    },
+    {
+      "osd": 7,
+      "uuid": "66f4ce17-e59a-4bd4-a8d1-b136c9dbff41",
+      "up": 1,
+      "down": 0,
+      "in": 1,
+      "out": 0
+    }
+  ],
+  "pools": [
+    {
+      "pool": 1,
+      "pool_name": "data",
+      "size": 3,
+      "min_size": 2,
+      "crush_rule": 1
+    }
+  ]
+}

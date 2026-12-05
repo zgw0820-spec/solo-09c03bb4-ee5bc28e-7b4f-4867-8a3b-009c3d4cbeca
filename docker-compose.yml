@@ -1,0 +1,18 @@
+services:
+  approval-api:
+    build: .
+    image: ceph-disk-approval:latest
+    container_name: ceph-disk-approval
+    ports:
+      - "8000:8000"
+    environment:
+      APPROVAL_DB_PATH: /data/approvals.sqlite3
+      CHECK_EPOCH: "1"
+    volumes:
+      - approval-data:/data
+      # 夹具与演示脚本挂进去，便于容器内复现流程
+      - ./tests/fixtures:/fixtures:ro
+    restart: unless-stopped
+
+volumes:
+  approval-data:
